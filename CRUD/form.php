@@ -10,6 +10,9 @@
         <label for="nome">nome:</label>
         <input type="text" name="nome">
 
+        <label for="id">id:</label>
+        <input type="number" name="id">
+
         <input type="submit" name="enviar">
 
 
